@@ -70,17 +70,27 @@ Example:
 
   [/homepage-tab-container]
 
-**Bootstrap Tabs**
-Creates bootstrap tabs within this shortcode. (note numbers and icons options are optional)
+**Bootstrap Tabs** - Creates bootstrap tabs within this shortcode. (note numbers and icons options are optional)
+
 [tab-container names="name1, name2, name3" numbers="(0), (1), (2)" icons="search, book, question-sign"]
+
 [tab-pane name="name1"]
+
 Tab content here
+
 [/tab-pane]
+
 [tab-pane name="name2"]
+
  Tab content here
+
 [/tab-pane]
+
 [tab-pane name="name3"]
+
  Tab content here
+
 [/tab-pane]
+
 [/tab-container]
 
